@@ -1,0 +1,96 @@
+# Rust
+target/
+**/*.rs.bk
+Cargo.lock.bak
+
+# IDE
+.vs/
+.vscode/
+.idea/
+*.suo
+*.user
+*.sln.iml
+*.sln.docstates
+
+# Build
+*.log
+*.binlog
+*.pdb
+*.ilk
+*.obj
+*.exe
+
+# OS
+Thumbs.db
+ehthumbs.db
+[Dd]esktop.ini
+$RECYCLE.BIN/
+.DS_Store
+._*
+
+# Crash dumps
+*.dmp
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# Logs
+logs/
+log-*.txt
+
+# Configs with secrets
+.env
+.env.*
+appsettings.Development.json
+appsettings.Local.json
+appsettings.Production.json
+secrets.json
+connectionstrings.json
+apikeys.json
+
+# Reference
+reference/
+.agents/
+refactor/
+
+# Local-only working folders (not published)
+docs/
+scripts/
+.kiro/
+
+# Runtime data (portal bridge JSON, dev-mode database)
+.odmo-data/
+.odmo-portal/
+.codex-tmp/
+
+# Database
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# NuGet / .NET
+*.nupkg
+*.snupkg
+packages/
+artifacts/
+project.lock.json
+
+# Test results
+TestResult*/
+coverage*.json
+coverage*.xml
+
+# SSL
+*.pfx
+*.p12
+*.key
+*.crt
+*.cer
+*.pem
+CLAUDE.md
+AGENTS.md
+opencode.json

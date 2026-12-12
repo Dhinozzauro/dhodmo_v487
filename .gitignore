@@ -1,0 +1,16 @@
+/Cliente/
+/local/
+/server/target/
+__pycache__/
+*.pyc
+*.7z.*
+*.zip
+*.log
+*.dmp
+*.grf
+*.env
+*.pdb
+*.exe
+*.dll
+*.pf
+*.hf

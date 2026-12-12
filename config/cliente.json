@@ -1,0 +1,54 @@
+{
+  "volumes": {
+    "Unified-Cliente.7z.001": "3a0d50750d1208749c23382a33a23042fb133ae12ab61a36b4da983c2fd15400",
+    "Unified-Cliente.7z.002": "9bb771e1facbfe35e289e07100c2684aa57aa238827cf048e69ec544f219d2db",
+    "Unified-Cliente.7z.003": "660c9063cc7aa6c22c6655274df68b96e27f41dc011d5a11b9d5d25259a7c8c0",
+    "Unified-Cliente.7z.004": "932bb6c14d2e65d3277bd6c2bfca8a0d145a3ffde49570cf6c77534c04aa5d9e",
+    "Unified-Cliente.7z.005": "df79dbd03d5c88b41811bfdce9077169693165e7122446aeda0c91a2e2cac475",
+    "Unified-Cliente.7z.006": "741ba042e216a41f04fbaee719687d692022bda8c4b558b4cf1aa8ea5e05f31d",
+    "Unified-Cliente.7z.007": "d6366959b8183e08d4a51b8fe43f7f4f98084effce47603217bf225f0016a572",
+    "Unified-Cliente.7z.008": "02ed299b0f62c98deec12ecabd04d6e6ddb47af69b1bd836cbe8157c18ba639b"
+  },
+  "files": {
+    "DProject_R_ENG_local.exe": [
+      11309056,
+      "1038cd8a8e364df5b374b617611b67802a2670873ea67503c7d189511a341e15"
+    ],
+    "D3DX9_43.dll": [
+      1998168,
+      "0b28546be22c71834501f7d7185ede5d79742457331c7ee09efc14490dd64f5f"
+    ],
+    "DSETUP.dll": [
+      77160,
+      "aee44908f0dd1bbfdb55fc97605ad7b8fbe91204f17b45aff027e9e349d59b47"
+    ],
+    "mss32.dll": [
+      449536,
+      "0785b5f2aa81e68c41778bea1aa92ed545e2392827d90745838af2b14f6954fe"
+    ],
+    "PathEngine.dll": [
+      727552,
+      "4230bee6189a61fd8f6b89098aa2bf28a878a35ca463f238417adc724df4142a"
+    ],
+    "__ChangeIP.ini": [
+      36,
+      "1f899be6a09fa60db76361f5d38688548ca39aee42328439cc6cd67f463e15b5"
+    ],
+    "Data/Pack01.hf": [
+      1089368,
+      "621cc730e9dc49baf4ba37804f72d02390f93f23fa8628bcd9ff69119e596b59"
+    ],
+    "Data/Pack01.pf": [
+      16612348608,
+      "5eafe9124394ebf2ff9eaae49b4c0b6439c78f53cc5f4579d1d10fa363bfda04"
+    ],
+    "Data/Pack03.hf": [
+      1328,
+      "6739616aec1f1d296c91a354506aa8b7de251364604ef76dab3d457c81698b9a"
+    ],
+    "Data/Pack03.pf": [
+      145566934,
+      "07f9c82b707143b94d04e61ae67820e0421fdc0a361c815c39e223c89f1ae1bd"
+    ]
+  }
+}
